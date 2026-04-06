@@ -1,0 +1,25 @@
+# Build output
+Debug/
+Release/
+build/
+
+# STM32CubeIDE workspace metadata (if inside workspace)
+.metadata/
+.settings/
+*.launch
+
+# Dependency files
+*.d
+
+# Object files
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# IDE files you may or may not want
+# Remove these lines if you want to share IDE config with teammates
+.cproject
+.project
